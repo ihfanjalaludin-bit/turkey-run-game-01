@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gobble Dash — The Great Turkey Escape</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="960" height="540"></canvas>
+
+  <div id="hud">
+    <span id="hud-score">Score 0</span>
+    <span id="hud-distance">0 m / 1200 m</span>
+    <span id="hud-stage">Farmyard</span>
+    <span id="hud-lives">♥♥♥</span>
+    <span id="hud-dash">Dash ready (Shift)</span>
+    <button id="hud-mute" type="button">🔊 Sound on</button>
+  </div>
+  <div id="hud-toast" class="hidden"></div>
+
+  <div id="title-screen" class="overlay">
+    <h1>🦃 Gobble Dash</h1>
+    <p class="tagline">The Great Turkey Escape</p>
+    <p class="story">Thanksgiving is coming and the farmer has his eye on you.
+      Run from the farmyard, through the barn, out of the kitchen —
+      and reach the forest 1200 metres away.</p>
+    <ul class="controls">
+      <li><b>Space / ↑ / click</b> — jump</li>
+      <li><b>↓ / S</b> — duck under hanging knives &amp; lanterns</li>
+      <li><b>Shift / X</b> — dash</li>
+      <li><b>M</b> — mute</li>
+    </ul>
+    <p class="tip">Grab corn for points. Every stumble lets the farmer
+      close in — three stumbles and dinner is served.</p>
+    <button id="start-button" type="button">Start the escape</button>
+  </div>
+
+  <div id="end-screen" class="overlay hidden">
+    <h1 id="end-title">CAUGHT!</h1>
+    <p id="end-text"></p>
+    <p id="end-score"></p>
+    <button id="restart-button" type="button">Run again</button>
+  </div>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
